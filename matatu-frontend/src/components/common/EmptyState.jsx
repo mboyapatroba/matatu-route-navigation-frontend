@@ -3,7 +3,7 @@
  * Props: icon (emoji or svg), title, description, action (ReactNode)
  */
 function EmptyState({
-  icon = "🔍",
+  icon = "",
   title = "Nothing here yet",
   description = "",
   action = null,

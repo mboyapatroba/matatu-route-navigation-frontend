@@ -176,7 +176,7 @@ function RouteDetails() {
       {/* Stops list */}
       <div className="card p-5">
         <h2 className="text-sm font-semibold text-white/60 mb-4 flex items-center gap-2">
-          <span className="text-primary-500">📍</span>
+          <span className="text-primary-500"></span>
           All Stops ({route.stops?.length || 0})
         </h2>
         <div className="relative pl-4">
